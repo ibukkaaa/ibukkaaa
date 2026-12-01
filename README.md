@@ -2,12 +2,13 @@
 
 **Aspiring Machine Learning Engineer** · B.E. Computer Science & Engineering (2022–2026), Aarupadai Veedu Institute of Technology, Chennai
 
-I build and evaluate ML models in Python, turn raw data into insights, and have shipped full-stack web projects during my internships. I'm currently looking for **Machine Learning / AI roles**.
+I build and evaluate ML and deep learning models in Python, turn raw data into insights, and have shipped full-stack web projects during my internships. I'm currently looking for **Machine Learning / AI roles**.
 
 ---
 
 ### 🧠 What I work with
 
+- **Deep Learning & CV:** TensorFlow / Keras · CNNs · transfer learning (MobileNetV2) · data augmentation · OpenCV · dlib
 - **Machine Learning:** scikit-learn · Linear & Logistic Regression · KNN · Decision Trees · Random Forest · SVM · Bagging ensembles · model evaluation (accuracy, precision, recall, F1, confusion matrix, R², MAE/RMSE)
 - **Data:** Python · Pandas · NumPy · Matplotlib · SQL · Power BI · R (ggplot2, ANOVA, hypothesis testing)
 - **Web:** HTML · CSS · JavaScript · Java
@@ -27,12 +28,15 @@ I build and evaluate ML models in Python, turn raw data into insights, and have 
 
 ### 📌 Featured projects
 
-- **[ML Internship Work — RISS Technologies](https://github.com/ibukkaaa/riss-tech-project-work-and-files)**
-  Regression, classification and ensemble models in scikit-learn, including a model comparison on the Iris dataset (KNN vs Decision Tree vs Random Forest vs SVM vs Logistic Regression) and data-cleaning pipelines in Pandas.
-- **[Bazar.in — E-commerce Platform (HCLTech)](https://github.com/ibukkaaa/HCL_project_avit)** · [Live demo](https://ibukkaaa.github.io/HCL_project_avit/)
-  Full-stack shopping site with product catalog, cart, an AI "style adviser" page and Razorpay payments. I built the frontend and designed the database schema.
-- **[Data Analytics with R](https://github.com/ibukkaaa/Data-Analytics-Add-on-course)**
-  Course notes and code on statistical testing, ANOVA and data visualization with ggplot2.
+| Project | What it does | Stack |
+|---|---|---|
+| **[Skin Disease CNN](https://github.com/ibukkaaa/skin-disease-cnn)** | Classifies 5 skin conditions from images with **87% test accuracy**, using augmentation, early stopping and a CLI predictor | TensorFlow/Keras |
+| **[Face Recognition](https://github.com/ibukkaaa/face-recognition-mobilenetv2)** | Identifies people from photos with MobileNetV2 embeddings and cosine similarity | TensorFlow, OpenCV, dlib |
+| **[Handwritten Digit Recognition](https://github.com/ibukkaaa/handwritten-digit-recognition-cnn)** | CNN that reads digits from your own images, with custom preprocessing and a 6-vs-9 fix | TensorFlow/Keras |
+| **[Skin Disease Prediction (ML)](https://github.com/ibukkaaa/skin-disease-prediction-ml)** | Compares 12 regression and classification algorithms (best R² = 0.77) | scikit-learn |
+| **[ML Internship Work (RISS)](https://github.com/ibukkaaa/riss-tech-project-work-and-files)** | Regression, classification and ensemble models, plus an Iris model comparison | scikit-learn, Pandas |
+| **[Bazar.in E-commerce](https://github.com/ibukkaaa/HCL_project_avit)** · [Live demo](https://ibukkaaa.github.io/HCL_project_avit/) | Full-stack shopping site (HCLTech); I built the frontend and DB schema | HTML/CSS/JS, SQL |
+| **[Data Analytics with R](https://github.com/ibukkaaa/Data-Analytics-Add-on-course)** | Statistical testing, ANOVA and ggplot2 visualisation | R |
 
 ---
 
