@@ -29,7 +29,7 @@ I build and evaluate ML models in Python, turn raw data into insights, and have 
 
 - **[ML Internship Work — RISS Technologies](https://github.com/ibukkaaa/riss-tech-project-work-and-files)**
   Regression, classification and ensemble models in scikit-learn, including a model comparison on the Iris dataset (KNN vs Decision Tree vs Random Forest vs SVM vs Logistic Regression) and data-cleaning pipelines in Pandas.
-- **[Bazar.in — E-commerce Platform (HCLTech)](https://github.com/ibukkaaa/HCL_project_avit)**
+- **[Bazar.in — E-commerce Platform (HCLTech)](https://github.com/ibukkaaa/HCL_project_avit)** · [Live demo](https://ibukkaaa.github.io/HCL_project_avit/)
   Full-stack shopping site with product catalog, cart, an AI "style adviser" page and Razorpay payments. I built the frontend and designed the database schema.
 - **[Data Analytics with R](https://github.com/ibukkaaa/Data-Analytics-Add-on-course)**
   Course notes and code on statistical testing, ANOVA and data visualization with ggplot2.
