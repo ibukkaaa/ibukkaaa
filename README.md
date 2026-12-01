@@ -9,7 +9,7 @@ I build and evaluate ML and deep learning models in Python, turn raw data into i
 ### 🧠 What I work with
 
 - **Deep Learning & CV:** TensorFlow / Keras · CNNs · transfer learning (MobileNetV2) · data augmentation · OpenCV · dlib
-- **Machine Learning:** scikit-learn · Linear & Logistic Regression · KNN · Decision Trees · Random Forest · SVM · Bagging ensembles · model evaluation (accuracy, precision, recall, F1, confusion matrix, R², MAE/RMSE)
+- **Machine Learning:** scikit-learn · imbalanced classification · GridSearchCV & stratified cross-validation · Linear & Logistic Regression · KNN · Decision Trees · Random Forest · SVM · Bagging ensembles · model evaluation (accuracy, precision, recall, F1, confusion matrix, R², MAE/RMSE)
 - **Data:** Python · Pandas · NumPy · Matplotlib · SQL · Power BI · R (ggplot2, ANOVA, hypothesis testing)
 - **Web:** HTML · CSS · JavaScript · Java
 
@@ -30,6 +30,7 @@ I build and evaluate ML and deep learning models in Python, turn raw data into i
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[Telecom Churn Prediction](https://github.com/ibukkaaa/telecom-churn-prediction)** | Finds customers about to cancel on an imbalanced dataset (14.5% churn): Random Forest catches **67% of churners at 72% precision**, ROC-AUC 0.86 | scikit-learn |
 | **[Skin Disease CNN](https://github.com/ibukkaaa/skin-disease-cnn)** | Classifies 5 skin conditions from images with **87% test accuracy**, using augmentation, early stopping and a CLI predictor | TensorFlow/Keras |
 | **[Face Recognition](https://github.com/ibukkaaa/face-recognition-mobilenetv2)** | Identifies people from photos with MobileNetV2 embeddings and cosine similarity | TensorFlow, OpenCV, dlib |
 | **[Handwritten Digit Recognition](https://github.com/ibukkaaa/handwritten-digit-recognition-cnn)** | CNN that reads digits from your own images, with custom preprocessing and a 6-vs-9 fix | TensorFlow/Keras |
